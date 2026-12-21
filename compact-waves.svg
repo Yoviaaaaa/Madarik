@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="none">
+  <rect width="1600" height="1000" fill="#ffffff"/>
+
+  <!-- Small right-side fragment. -->
+  <path d="M1600,80 C1515,95 1528,175 1438,230 C1370,272 1392,348 1320,390 C1268,420 1285,468 1228,510 L1600,510 Z" fill="#A8B890" fill-opacity="0.28"/>
+  <path d="M1600,80 C1515,95 1528,175 1438,230 C1370,272 1392,348 1320,390 C1268,420 1285,468 1228,510" fill="none" stroke="#A8B890" stroke-width="8" fill-opacity="0.45"/>
+
+  <!-- Small left-side fragment. -->
+  <path d="M0,720 C80,690 120,735 172,798 C220,856 260,882 320,920 L0,920 Z" fill="#f1e5e7" fill-opacity="0.34"/>
+  <path d="M0,720 C80,690 120,735 172,798 C220,856 260,882 320,920" fill="none" stroke="#f1e5e7" stroke-width="7"/>
+
+  <!-- Very small lower-edge wave. -->
+  <path d="M690,1000 C725,940 790,938 830,1000 Z" fill="#A8B890" fill-opacity="0.18"/>
+</svg>

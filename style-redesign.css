@@ -206,7 +206,7 @@ main::before {
   position: absolute;
   inset: 0;
   z-index: 0;
-  background: url("Assets/gold-diagonal-wave.svg?v=3") center / 100% 100%
+  background: url("gold-diagonal-wave.svg?v=3") center / 100% 100%
     no-repeat;
   content: "";
   opacity: 0.9;

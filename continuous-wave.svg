@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 4000" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="teal-flow" x1="1" y1="0" x2="0.15" y2="1">
+      <stop offset="0" stop-color="#dcebe5" stop-opacity=".72"/>
+      <stop offset=".52" stop-color="#e8eee5" stop-opacity=".46"/>
+      <stop offset="1" stop-color="#f3ead6" stop-opacity=".42"/>
+    </linearGradient>
+    <linearGradient id="gold-flow" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c59a4a" stop-opacity=".62"/>
+      <stop offset="1" stop-color="#c59a4a" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+
+  <!-- One steep, uninterrupted sweep ties all four scrolling sections together. -->
+  <path d="M1650,-180 C1370,150 1530,430 1210,760 C870,1110 1310,1330 960,1690 C620,2040 1050,2290 720,2640 C390,2970 800,3260 410,3590 C220,3760 170,4010 70,4220 L1650,4220 Z" fill="url(#teal-flow)"/>
+  <path d="M1650,-180 C1370,150 1530,430 1210,760 C870,1110 1310,1330 960,1690 C620,2040 1050,2290 720,2640 C390,2970 800,3260 410,3590 C220,3760 170,4010 70,4220" fill="none" stroke="url(#gold-flow)" stroke-width="18"/>
+
+  <!-- A softer counter-curve creates an intentionally off-centre, organic balance. -->
+  <path d="M-120,2480 C180,2260 360,2480 500,2780 C660,3120 500,3450 760,4220 L-120,4220 Z" fill="#f0e5cf" fill-opacity=".32"/>
+  <path d="M-120,2480 C180,2260 360,2480 500,2780 C660,3120 500,3450 760,4220" fill="none" stroke="#b6cfc3" stroke-width="12" opacity=".55"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 3400" preserveAspectRatio="none" fill="none">
+	<!-- Natural direction: upper-right toward lower-left, with nested soft ribbons. -->
+	<path d="M1660 -180 C1350 170 1500 450 1160 770 C850 1060 1110 1390 760 1700 C420 2000 760 2290 390 2600 C180 2780 120 3100 -120 3500" stroke="#D3AA5B" stroke-width="260" stroke-linecap="round" opacity=".07"/>
+	<path d="M1720 -140 C1410 210 1550 500 1220 820 C900 1120 1170 1430 820 1750 C490 2050 820 2330 460 2650 C240 2840 180 3160 -70 3520" stroke="#D3AA5B" stroke-width="130" stroke-linecap="round" opacity=".11"/>
+	<path d="M1590 -160 C1280 190 1430 470 1090 790 C780 1080 1040 1410 690 1720 C350 2020 690 2310 320 2620 C110 2800 50 3120 -190 3520" stroke="#D3AA5B" stroke-width="54" stroke-linecap="round" opacity=".15"/>
+	<path d="M1660 -180 C1350 170 1500 450 1160 770 C850 1060 1110 1390 760 1700 C420 2000 760 2290 390 2600 C180 2780 120 3100 -120 3500" stroke="#D3AA5B" stroke-width="5" stroke-linecap="round" opacity=".46"/>
+	<path d="M1720 -140 C1410 210 1550 500 1220 820 C900 1120 1170 1430 820 1750 C490 2050 820 2330 460 2650 C240 2840 180 3160 -70 3520" stroke="#D3AA5B" stroke-width="2" stroke-linecap="round" opacity=".5"/>
+</svg>

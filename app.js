@@ -239,7 +239,10 @@ function placeholder(type, caption) {
 
 function createMedia(item, alt) {
   const type = item?.type || "image";
-  const url = item?.url?.trim();
+  const mediaUrl = item?.url?.trim();
+  const url = mediaUrl && !mediaUrl.includes("/")
+    ? `Assets/Work/${mediaUrl}`
+    : mediaUrl;
   const caption = item?.caption || alt;
   if (!url) return placeholder(type, caption);
 

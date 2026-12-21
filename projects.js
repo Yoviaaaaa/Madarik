@@ -10,7 +10,7 @@
     media       الصورة أو الفيديو الرئيسي: { type: "image" أو "video", url: "" }
 
   اترك url فارغًا ليظهر مكان محجوز. مثال بعد الإضافة:
-    media: { type: "image", url: "Assets/Work/2.jpeg" }
+    media: { type: "image", url: "2.jpeg" }
 
   أنواع الأقسام (type):
     text        فقرات:            { type, title, paragraphs: [] }
@@ -61,7 +61,7 @@ window.PROJECTS = [
         ],
       },
     ],
-    media: { type: "image", url: "Assets/Work/10.jpeg" },
+    media: { type: "image", url: "10.jpeg" },
   },
   {
     id: "reading-wheel",
@@ -87,7 +87,7 @@ window.PROJECTS = [
         text: "جعل القراءة نشاطًا ممتعًا وتفاعليًا، وتحفيز الطلاب على اكتشاف كتب جديدة.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/2.jpeg" },
+    media: { type: "image", url: "2.jpeg" },
   },
   {
     id: "draw-a-question",
@@ -114,7 +114,7 @@ window.PROJECTS = [
         text: "تنمية الفضول وحب البحث، وربط السؤال بمصدر المعرفة بدلًا من الاكتفاء بالإجابة.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/1.jpeg" },
+    media: { type: "image", url: "1.jpeg" },
   },
   {
     id: "library-model",
@@ -139,7 +139,7 @@ window.PROJECTS = [
         text: "توضيح شكل المكتبة وإمكانياتها بطريقة بصرية ملموسة.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/11.jpeg" },
+    media: { type: "image", url: "11.jpeg" },
   },
   {
     id: "brochures-and-signs",
@@ -165,7 +165,7 @@ window.PROJECTS = [
         text: "وسيلة لتحفيز الطلاب على الاستكشاف والتعلم والابتكار، إذ يحصل الطالب على ختم يعكس مشاركته وتقدمه.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/8.jpeg" },
+    media: { type: "image", url: "8.jpeg" },
   },
   {
     id: "learning-dimensions",
@@ -215,7 +215,7 @@ window.PROJECTS = [
         text: "المعرفة الحقيقية لا تتوقف عند معرفة المشكلة، بل تمتد إلى فهمها والتعامل معها والمساهمة في حلها.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/7.jpeg" },
+    media: { type: "image", url: "7.jpeg" },
   },
   {
     id: "library-website",
@@ -249,7 +249,7 @@ window.PROJECTS = [
         text: "منح المكتبة حضورًا رقميًا، وإتاحة التعرف على أنشطتها ومحتواها بسهولة.",
       },
     ],
-    media: { type: "image", url: "Assets/Work/6.jpeg" },
+    media: { type: "image", url: "6.jpeg" },
   },
   {
     id: "podcast",
@@ -264,7 +264,7 @@ window.PROJECTS = [
         paragraphs: ["يقدّم المحتوى بأسلوب صوتي مختلف عن المطويات والملصقات."],
       },
     ],
-    media: { type: "video", url: "Assets/Work/13.mp4" },
+    media: { type: "video", url: "13.mp4" },
   },
   {
     id: "achievement-file",
@@ -288,6 +288,6 @@ window.PROJECTS = [
         ],
       },
     ],
-    media: { type: "image", url: "Assets/Work/5.jpeg" },
+    media: { type: "image", url: "5.jpeg" },
   },
 ];
