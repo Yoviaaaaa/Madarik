@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#102849" />
+    <title>مدارك | نكتشف، نفكر، نبدع.</title>
+    <link rel="icon" type="image/png" href="Assets/logo_centered-circle.png" />
+    <link rel="stylesheet" href="style-redesign.css?v=11" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Almarai:wght@300;400;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+      integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#welcome" aria-label="الصفحة الرئيسية">
+        <img src="Assets/logo_centered-circle.png" alt="شعار مدارك" />
+        <span class="brand-copy">
+          <strong>مدارك</strong>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="التنقل الرئيسي">
+        <button class="nav-link active" type="button" data-scroll="welcome">
+          الرئيسية
+        </button>
+        <button class="nav-link" type="button" data-scroll="newsletters">
+          الخدمات المكتبية
+        </button>
+        <button class="nav-link" type="button" data-scroll="news">
+          نشرة المسابقات
+        </button>
+        <button class="nav-link" type="button" data-scroll="works">
+          الأعمال
+        </button>
+        <button class="nav-link" type="button" data-view="about">عنا</button>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        aria-label="التبديل إلى الوضع الداكن"
+        title="التبديل إلى الوضع الداكن"
+      >
+        <i class="fas fa-moon" aria-hidden="true"></i>
+      </button>
+
+      <button
+        class="dashboard-toggle"
+        type="button"
+        aria-label="فتح القائمة"
+        aria-expanded="false"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="mobile-dashboard" aria-label="قائمة التنقل">
+      <div class="dashboard-head">
+        <span>القائمة</span>
+        <button
+          class="dashboard-close"
+          type="button"
+          aria-label="إغلاق القائمة"
+        >
+          <i class="fas fa-xmark"></i>
+        </button>
+      </div>
+      <button class="dashboard-link active" type="button" data-scroll="welcome">
+        <i class="fas fa-house"></i><span>الرئيسية</span>
+      </button>
+      <button class="dashboard-link" type="button" data-scroll="newsletters">
+        <i class="fas fa-book-open"></i><span>الخدمات المكتبية</span>
+      </button>
+      <button class="dashboard-link" type="button" data-scroll="news">
+        <i class="fas fa-newspaper"></i><span>نشرة المسابقات</span>
+      </button>
+      <button class="dashboard-link" type="button" data-scroll="works">
+        <i class="fas fa-images"></i><span>الأعمال</span>
+      </button>
+      <button class="dashboard-link" type="button" data-view="about">
+        <i class="fas fa-circle-info"></i><span>عنا</span>
+      </button>
+    </nav>
+    <button
+      class="dashboard-overlay"
+      type="button"
+      aria-label="إغلاق القائمة"
+    ></button>
+
+    <main>
+      <div class="scroll-page">
+        <section class="welcome section" id="welcome">
+          <div class="welcome-copy">
+            <span class="eyebrow">نكتشف، نفكر، نبدع.</span>
+            <h1>فريق مدارك</h1>
+            <p>
+              اكتشف النشرات والأنشطة والمعلومات المتاحة من خلال مكتبة مدرستنا.
+            </p>
+            <div class="welcome-actions">
+              <button
+                class="primary-button"
+                type="button"
+                data-scroll="newsletters"
+              >
+                تصفح النشرات
+              </button>
+              <button class="secondary-button" type="button" data-view="about">
+                اعرف المزيد
+              </button>
+            </div>
+          </div>
+          <div class="welcome-art">
+            <img
+              class="welcome-photo"
+              src="Assets/location-1.jpeg"
+              alt="قاعة مكتبة المدرسة ورفوف الكتب"
+            />
+            <span class="photo-label">من مكتبتنا</span>
+          </div>
+        </section>
+
+        <section class="newsletters section" id="newsletters">
+          <div class="section-heading">
+            <span class="eyebrow">خدمات المكتبة</span>
+            <h2>الخدمات المكتبية</h2>
+          </div>
+          <div
+            class="services-carousel"
+            dir="rtl"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="الخدمات المكتبية"
+          >
+            <button
+              class="services-arrow services-prev"
+              type="button"
+              aria-label="الخدمة السابقة"
+            >
+              <i class="fas fa-chevron-right"></i>
+            </button>
+            <div class="services-viewport">
+              <div class="services-track">
+                <article class="post-item">
+                  <i class="fas fa-book"></i>
+                  <div>
+                    <p>تعليم الطلاب مهارات البحث عن المعلومات.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-laptop"></i>
+                  <div>
+                    <p>التوعية بالاستخدام الآمن والمسؤول للذكاء الاصطناعي.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-user-graduate"></i>
+                  <div>
+                    <p>إنتاج المحتوى الثقافي الرقمي.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-book-open-reader"></i>
+                  <div>
+                    <p>تصميم البودكاست التعليمي والثقافي.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-laptop-file"></i>
+                  <div>
+                    <p>إنشاء مكتبات إلكترونية ومصادر رقمية.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>استخدام QR Code للوصول إلى الكتب والأنشطة والمعلومات.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>تنمية مهارات الثقافة المعلوماتية والرقمية.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>نشر ثقافة التسامح واحترام الاختلاف.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>تنمية مهارات الحوار والتواصل.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>دعم الطلاب الموهوبين وتشجيع مواهبهم.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>تعزيز قيم المواطنة والانتماء.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>نشر الوعي بالقضايا المجتمعية.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>تشجيع العمل التطوعي والمبادرات الطلابية.</p>
+                  </div>
+                </article>
+                <article class="post-item">
+                  <i class="fas fa-comments"></i>
+                  <div>
+                    <p>توفير فرص المشاركة والتعاون بين الطلاب.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button
+              class="services-arrow services-next"
+              type="button"
+              aria-label="الخدمة التالية"
+            >
+              <i class="fas fa-chevron-left"></i>
+            </button>
+          </div>
+        </section>
+
+        <section class="news section" id="news">
+          <div class="section-heading">
+            <span class="eyebrow">آخر المستجدات</span>
+            <h2>نشرة المسابقات</h2>
+          </div>
+          <div class="post-list">
+            <article class="post-item">
+              <i class="fas fa-trophy"></i>
+              <div>
+                <time>مسابقة حالية</time>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+            <article class="post-item">
+              <i class="fas fa-calendar-days"></i>
+              <div>
+                <time>موعد جديد</time>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+            <article class="post-item">
+              <i class="fas fa-award"></i>
+              <div>
+                <time>نتيجة المسابقة</time>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="works section" id="works">
+          <div class="works-header">
+            <div class="section-heading">
+              <span class="eyebrow">مشاريعنا وأنشطتنا</span>
+              <h2>الأعمال</h2>
+            </div>
+            <div class="gallery-controls" aria-label="عناصر المعرض">
+              <button
+                class="gallery-arrow gallery-prev"
+                type="button"
+                aria-label="السابق"
+              >
+                <i class="fas fa-chevron-right"></i>
+              </button>
+              <button
+                class="gallery-arrow gallery-next"
+                type="button"
+                aria-label="التالي"
+              >
+                <i class="fas fa-chevron-left"></i>
+              </button>
+            </div>
+          </div>
+          <div
+            class="gallery-viewport"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="معرض الأعمال"
+          >
+            <div class="gallery-track"></div>
+          </div>
+        </section>
+      </div>
+
+      <section class="view-section about-view" id="about" aria-hidden="true">
+        <div class="about-layout">
+          <div class="about-copy">
+            <span class="eyebrow">تعرف علينا</span>
+            <h1>عنا</h1>
+            <h2>من نحن؟</h2>
+            <p>
+              نحن فريق «مدارك»، فريق من الطالبات اجتمعن حول هدف مشترك، وهو جعل
+              المكتبة المدرسية مساحة نابضة بالمعرفة والإبداع، ومكانًا يجذب
+              الطلاب لاكتشاف عوالم جديدة من خلال القراءة والتعلم والمشاركة. نؤمن
+              بأن المكتبة ليست مجرد مكان يضم الكتب، بل بيئة متكاملة لاكتشاف
+              المواهب، وتنمية التفكير، وتبادل الأفكار، وتحويل المعرفة إلى سلوك
+              ومبادرات إيجابية. ومن خلال أنشطتنا وندواتنا ومشروعاتنا التفاعلية،
+              نسعى إلى بناء علاقة حقيقية بين الطلاب والمكتبة، تجعل التعلم تجربة
+              ممتعة ومؤثرة.
+            </p>
+            <h3>رؤيتنا</h3>
+            <p>
+              أن تصبح المكتبة المدرسية مركزًا جاذبًا للتعلم والإبداع، يجد فيه كل
+              طالب فرصة لاكتشاف اهتماماته، وتنمية قدراته، وتوسيع مداركه؛ لتنـشئة
+              أجيال محبة للمعرفة، واعية بقضايا مجتمعها، وقادرة على التفكير
+              والمبادرة وصناعة التغيير.
+            </p>
+            <h3>رسالتنا</h3>
+            <p>
+              نشر ثقافة القراءة والتعلم بين الطلاب من خلال أنشطة مبتكرة، وندوات
+              هادفة، ومبادرات تفاعلية، وتوظيف مصادر المعرفة والتكنولوجيا بصورة
+              إيجابية؛ لتحويل المكتبة من مكان تقليدي إلى مساحة حيوية للمشاركة
+              والاكتشاف والإبداع.
+            </p>
+            <!-- Replace PDF_URL below with the actual PDF address. -->
+            <a
+              class="pdf-button"
+              href="Assets/هوية_فريق_مدارك_جاهز_للطباعة.pdf"
+              target="_blank"
+              rel="noopener"
+            >
+              <i class="fas fa-file-pdf"></i> عرض الملف التعريفي PDF
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="view-section project-view" id="project" aria-hidden="true">
+        <article class="project-layout">
+          <button class="project-back" type="button">
+            <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            <span>العودة إلى الأعمال</span>
+          </button>
+          <div class="project-content"></div>
+        </article>
+      </section>
+    </main>
+
+    <script src="projects.js?v=2"></script>
+    <script src="app.js?v=31"></script>
+  </body>
+</html>
